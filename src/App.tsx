@@ -1,26 +1,18 @@
-import React from 'react';
-import logo from './logo.svg';
 import './App.css';
+import Application from './components/application/application';
+import Counter2 from './components/counter2/conter2';
+import { Skills2 } from './components/skills2/skills2';
 
 function App() {
+  const skills2 = ["HTML", "CSS", "JavaScript"];
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+    <>
+      {/* <Application />
+      <Skills2 skills2={skills2} /> */}
+      <Counter2 />
+    </>
   );
 }
 
 export default App;
+
